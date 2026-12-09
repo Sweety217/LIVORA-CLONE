@@ -1,0 +1,307 @@
+
+[
+  {
+    "id": 1,
+    "thumbnail": "/images/newArrivalsImg2.webp",
+    "title": "Utthan Lounge Chair",
+    "category": "new-arrivals",
+    "discount": 29,
+    "description": "A modern lounge chair with a soft cushioned seat and elegant wooden legs.",
+    "oldPrice": 15700,
+    "price": 11090
+  },
+  {
+    "id": 2,
+    "thumbnail": "/images/newArrivalsImg3.webp",
+    "title": "Vita Accent Chair",
+    "category": "new-arrivals",
+    "discount": 25,
+    "description": "A stylish accent chair designed to bring comfort and sophistication to your living space.",
+    "oldPrice": 18000,
+    "price": 13500
+  },
+  {
+    "id": 3,
+    "thumbnail": "/images/newArrivalsImg4.webp",
+    "title": "Arlo Coffee Table",
+    "category": "new-arrivals",
+    "discount": 20,
+    "description": "A minimal coffee table with a beautiful natural wood finish.",
+    "oldPrice": 12500,
+    "price": 10000
+  },
+  {
+    "id": 4,
+    "thumbnail": "/images/newArrivalsImg5.webp",
+    "title": "Mira Side Table",
+    "category": "new-arrivals",
+    "discount": 30,
+    "description": "A compact and elegant side table perfect for modern interiors.",
+    "oldPrice": 8500,
+    "price": 5950
+  },
+  {
+    "id": 5,
+    "thumbnail": "/images/newArrivalsImg6.webp",
+    "title": "Nora Lounge Sofa",
+    "category": "new-arrivals",
+    "discount": 15,
+    "description": "A contemporary sofa featuring premium upholstery and a comfortable seating design.",
+    "oldPrice": 45000,
+    "price": 38250
+  },
+  {
+    "id": 6,
+    "thumbnail": "/images/newArrivalsImg7.webp",
+    "title": "Elora Floor Lamp",
+    "category": "new-arrivals",
+    "discount": 20,
+    "description": "A graceful floor lamp that creates a warm and inviting atmosphere.",
+    "oldPrice": 9500,
+    "price": 7600
+  },
+
+  {
+    "id": 7,
+    "thumbnail": "/images/chairsImg2.webp",
+    "title": "Aurelia Dining Chair",
+    "category": "chairs",
+    "discount": 25,
+    "description": "A beautifully crafted dining chair with a comfortable upholstered seat.",
+    "oldPrice": 12000,
+    "price": 9000
+  },
+  {
+    "id": 8,
+    "thumbnail": "/images/chairsImg3.webp",
+    "title": "Oslo Wooden Chair",
+    "category": "chairs",
+    "discount": 20,
+    "description": "A timeless wooden chair with a clean Scandinavian-inspired design.",
+    "oldPrice": 10000,
+    "price": 8000
+  },
+  {
+    "id": 9,
+    "thumbnail": "/images/chairsImg4.webp",
+    "title": "Luna Accent Chair",
+    "category": "chairs",
+    "discount": 30,
+    "description": "A cozy accent chair with a soft fabric finish for everyday relaxation.",
+    "oldPrice": 20000,
+    "price": 14000
+  },
+  {
+    "id": 10,
+    "thumbnail": "/images/chairsImg5.webp",
+    "title": "Milo Bar Chair",
+    "category": "chairs",
+    "discount": 35,
+    "description": "A contemporary bar chair with a supportive backrest and elegant silhouette.",
+    "oldPrice": 16000,
+    "price": 10400
+  },
+  {
+    "id": 11,
+    "thumbnail": "/images/chairsImg6.webp",
+    "title": "Cove Lounge Chair",
+    "category": "chairs",
+    "discount": 15,
+    "description": "A premium lounge chair designed for comfortable and stylish living.",
+    "oldPrice": 24000,
+    "price": 20400
+  },
+  {
+    "id": 12,
+    "thumbnail": "/images/chairsImg7.webp",
+    "title": "Riva Office Chair",
+    "category": "chairs",
+    "discount": 40,
+    "description": "An ergonomic office chair combining practical support with modern aesthetics.",
+    "oldPrice": 18000,
+    "price": 10800
+  },
+
+  {
+    "id": 13,
+    "thumbnail": "/images/sofasImg2.webp",
+    "title": "Monroe 3 Seater Sofa",
+    "category": "sofas",
+    "discount": 25,
+    "description": "A spacious three-seater sofa with plush cushions and premium fabric upholstery.",
+    "oldPrice": 80000,
+    "price": 60000
+  },
+  {
+    "id": 14,
+    "thumbnail": "/images/sofasImg3.webp",
+    "title": "Aveline Corner Sofa",
+    "category": "sofas",
+    "discount": 30,
+    "description": "A luxurious corner sofa that makes the most of your living room space.",
+    "oldPrice": 120000,
+    "price": 84000
+  },
+  {
+    "id": 15,
+    "thumbnail": "/images/sofasImg4.webp",
+    "title": "Nora Two Seater Sofa",
+    "category": "sofas",
+    "discount": 20,
+    "description": "A compact two-seater sofa with a soft and inviting contemporary design.",
+    "oldPrice": 55000,
+    "price": 44000
+  },
+  {
+    "id": 16,
+    "thumbnail": "/images/sofasImg5.webp",
+    "title": "Celine Modular Sofa",
+    "category": "sofas",
+    "discount": 35,
+    "description": "A versatile modular sofa that adapts beautifully to your living space.",
+    "oldPrice": 140000,
+    "price": 91000
+  },
+  {
+    "id": 17,
+    "thumbnail": "/images/sofasImg6.webp",
+    "title": "Eden Loveseat Sofa",
+    "category": "sofas",
+    "discount": 15,
+    "description": "A charming loveseat sofa with elegant details and comfortable cushioning.",
+    "oldPrice": 60000,
+    "price": 51000
+  },
+  {
+    "id": 18,
+    "thumbnail": "/images/sofasImg7.jpg",
+    "title": "Harper Sofa Bed",
+    "category": "sofas",
+    "discount": 40,
+    "description": "A practical sofa bed that combines comfortable seating with extra sleeping space.",
+    "oldPrice": 75000,
+    "price": 45000
+  },
+
+  {
+    "id": 19,
+    "thumbnail": "/images/bestSellersImg2.webp",
+    "title": "Scandi Lounge Chair",
+    "category": "best-sellers",
+    "discount": 20,
+    "description": "A customer-favourite lounge chair with a minimal design and natural wood finish.",
+    "oldPrice": 25000,
+    "price": 20000
+  },
+  {
+    "id": 20,
+    "thumbnail": "/images/bestSellersImg3.webp",
+    "title": "Roma 3 Seater Sofa",
+    "category": "best-sellers",
+    "discount": 25,
+    "description": "A popular three-seater sofa offering generous comfort and timeless styling.",
+    "oldPrice": 90000,
+    "price": 67500
+  },
+  {
+    "id": 21,
+    "thumbnail": "/images/bestSellersImg4.webp",
+    "title": "Atlas Coffee Table",
+    "category": "best-sellers",
+    "discount": 30,
+    "description": "A bestselling coffee table with a refined silhouette and warm finish.",
+    "oldPrice": 20000,
+    "price": 14000
+  },
+  {
+    "id": 22,
+    "thumbnail": "/images/bestSellersImg5.webp",
+    "title": "Willow Dining Chair",
+    "category": "best-sellers",
+    "discount": 15,
+    "description": "A versatile dining chair loved for its comfort and understated elegance.",
+    "oldPrice": 14000,
+    "price": 11900
+  },
+  {
+    "id": 23,
+    "thumbnail": "/images/bestSellersImg6.webp",
+    "title": "Sienna Bedside Table",
+    "category": "best-sellers",
+    "discount": 35,
+    "description": "A functional bedside table with a beautiful minimalist design.",
+    "oldPrice": 18000,
+    "price": 11700
+  },
+  {
+    "id": 24,
+    "thumbnail": "/images/bestSellersImg7.webp",
+    "title": "Arden Accent Cabinet",
+    "category": "best-sellers",
+    "discount": 20,
+    "description": "A stylish storage cabinet that adds character and functionality to your home.",
+    "oldPrice": 35000,
+    "price": 28000
+  },
+
+  {
+    "id": 25,
+    "thumbnail": "/images/upto60%OffImg2.jpg",
+    "title": "Luxe Accent Chair",
+    "category": "upto-60-off",
+    "discount": 60,
+    "description": "A statement accent chair with a premium look at an attractive price.",
+    "oldPrice": 25000,
+    "price": 10000
+  },
+  {
+    "id": 26,
+    "thumbnail": "/images/upto60%OffImg3.jpg",
+    "title": "Tara Side Table",
+    "category": "upto-60-off",
+    "discount": 50,
+    "description": "A simple and elegant side table for your bedroom or living room.",
+    "oldPrice": 12000,
+    "price": 6000
+  },
+  {
+    "id": 27,
+    "thumbnail": "/images/upto60%OffImg4.jpg",
+    "title": "Nova Bookshelf",
+    "category": "upto-60-off",
+    "discount": 45,
+    "description": "A modern bookshelf that keeps your favourite books and decor organised.",
+    "oldPrice": 30000,
+    "price": 16500
+  },
+  {
+    "id": 28,
+    "thumbnail": "/images/upto60%OffImg5.jpg",
+    "title": "Bella Dining Chair",
+    "category": "upto-60-off",
+    "discount": 55,
+    "description": "A comfortable dining chair with a refined contemporary appearance.",
+    "oldPrice": 20000,
+    "price": 9000
+  },
+  {
+    "id": 29,
+    "thumbnail": "/images/upto60%OffImg6.avif",
+    "title": "Urban Coffee Table",
+    "category": "upto-60-off",
+    "discount": 40,
+    "description": "A modern coffee table with a functional design for everyday living.",
+    "oldPrice": 25000,
+    "price": 15000
+  },
+  {
+    "id": 30,
+    "thumbnail": "/images/upto60%OffImg7.webp",
+    "title": "Cloud Lounge Sofa",
+    "category": "upto-60-off",
+    "discount": 60,
+    "description": "A soft and comfortable lounge sofa with a contemporary statement design.",
+    "oldPrice": 100000,
+    "price": 40000
+  }
+]
